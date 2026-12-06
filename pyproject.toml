@@ -1,0 +1,23 @@
+[project]
+name = "finai"
+version = "0.1.0"
+description = "AI Financial Analysis Assistant with FastAPI backend and Streamlit frontend"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "agno>=3.3.0",
+    "ddgs>=9.16.1",
+    "faiss-cpu>=1.16.1",
+    "fastapi>=0.165.2",
+    "fastembed>=0.9.1",
+    "httpx>=0.29.0",
+    "mcp>=2.3.0",
+    "numpy>=2.4.6",
+    "openai>=3.65.0",
+    "pydantic-settings>=2.16.4",
+    "pypdf>=7.2.0",
+    "python-multipart>=0.0.34",
+    "streamlit>=1.68.0",
+    "uvicorn[standard]>=0.55.0",
+    "yfinance>=1.8.0",
+]
